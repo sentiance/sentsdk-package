@@ -29,8 +29,8 @@ let package = Package(
         ),
         .binaryTarget(
             name: "SENTSDK",
-            url: "https://sentiance-u1-sdk-downloads.s3.eu-west-1.amazonaws.com/ios/frameworks/SENTSDK/6.33.0-rc1/SENTSDK-spm-6.33.0-rc1.xcframework.zip",
-            checksum: "6f15aeb8918b3eb2d500bc4efb234280345a859a24c06ed14a0cd22230ceae32"
+            url: "https://sentiance-u1-sdk-downloads.s3.eu-west-1.amazonaws.com/ios/frameworks/SENTSDK/6.33.0-rc2/SENTSDK-spm-6.33.0-rc2.xcframework.zip",
+            checksum: "4d47e5e02a8624aabb041bebd8bb839e0e4850a3fd53bbb3834c0625ae846325"
         ),
         .binaryTarget(
             name: "SENTTensorFlowLiteC",
